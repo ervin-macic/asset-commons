@@ -132,6 +132,16 @@
       "tags": ["gltf", "optimize", "compression", "cli", "open source"]
     },
     {
+      "id": "horrd", "name": "Horrd", "url": "https://horrd.com/models/", "kind": "library",
+      "makes": ["model"], "inputs": [], "formats": ["glb", "blend"],
+      "access": {"api": "no key", "mcp": "hosted at https://horrd.com/mcp", "web": true},
+      "pricing": "free", "pricing_note": "Search and previews are free. Downloads have a daily limit per public IP.",
+      "output_terms": "Horrd models are CC0 1.0. Check the licence and source on each record for other providers.",
+      "description": "Furniture, plants and architectural props with real dimensions, triangle counts, GLB files and editable Blender sources.",
+      "how_to_use": "Search https://horrd.com/v1/assets?provider=horrd&kind=Model&q=chair or use search_assets over MCP. Open the model page for the GLB or Source ZIP.",
+      "tags": ["cc0", "glb", "blender", "furniture", "archviz", "plants"]
+    },
+    {
       "id": "poly-pizza", "name": "Poly Pizza", "url": "https://poly.pizza", "kind": "library",
       "makes": ["model"], "inputs": [], "formats": ["glb", "fbx", "obj"],
       "access": {"api": "free API key (X-Auth-Token)", "web": true},
